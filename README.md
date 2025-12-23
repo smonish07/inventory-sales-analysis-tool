@@ -63,7 +63,7 @@ inventory_tool/
 
 ## How to Run
 
-1. Make sure Python 3.x is installed on the system.
+1. Make sure Python is installed on the system.
 2. Download or clone the project and open the `inventory_tool` folder.
 3. Open a terminal in the project root directory (the folder that contains `data/` and `src/`).
 4. Install the required dependencies using:
